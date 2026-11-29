@@ -8,6 +8,7 @@ while True:
     print("2. Subtraction (-)")
     print("3. Multiplication (*)")
     print("4. Division (/)")
+    print("5. Exit")
 
     choice = input("Enter your choice (1/2/3/4): ")
 
